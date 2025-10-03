@@ -1,0 +1,38 @@
+* {
+    margin:0;
+    padding:0;
+    text-decoration: none;
+    list-style: none;
+}
+.menu {
+   background:rgb(93, 68, 117);
+   margin: 30px;
+   padding: 20px;
+   width: 400px;
+   height: 500px;
+   border: 25px solid #000;
+   border-radius: 20px;
+}
+.menu h2 {
+    font: bold 30px Arial, sans-serif;
+    text-decoration: underline;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+}
+.menu a {
+     color:#000;
+     margin: 0 0 8px;
+}
+.conteudo {
+    margin: 26px;
+    padding: 14px;
+    width: 650px;
+    background: rgb(61, 138, 61);
+}
+.menu p {
+    font-size: 28px ;
+    margin: 0 0 20px;
+}
+.conteudo p  {
+   font-size: 28px;
+}
